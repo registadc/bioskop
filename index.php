@@ -32,11 +32,12 @@ if (isset($_GET['search'])) {
             color: #f8fafc;
             line-height: 1.6;
             padding: 20px;
+            margin-top: 60px;
         }
 
          .header-2 {
         width: 100%;
-        background-color: #0f172a;
+        background-color: #3a4a6eff;
         box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         padding: 12px 24px;
         position: fixed;
@@ -108,6 +109,8 @@ if (isset($_GET['search'])) {
         .search-box {
             margin-top: 30px;
             margin: 30px 0;
+            text-align: center;
+            margin-top: 100px; 
             text-align: center;
         }
         

@@ -24,7 +24,7 @@ $queryFilm = mysqli_query($koneksi, "SELECT * FROM film ORDER BY status DESC, na
     /* Header */
     .header-2 {
       width:100%;
-      background-color:#0f172a;
+      background-color:#3a4a6eff;
       box-shadow:0 2px 10px rgba(0,0,0,0.1);
       padding:12px 24px;
       position:fixed; top:0; left:0; z-index:999;
