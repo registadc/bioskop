@@ -141,11 +141,11 @@ while($film=mysqli_fetch_assoc($query)){
         .poster-preview {
             display: block;
             margin-bottom: 15px;
-            max-width: 200px;   /* batasi lebar maksimal */
-            height: auto;       /* tinggi menyesuaikan rasio */
+            max-width: 200px;   
+            height: auto;      
             border: 2px solid #fbbf24;
             border-radius: 8px;
-            object-fit: cover;  /* jika poster bukan rasio ideal */
+            object-fit: cover;  
         }
     </style>
 </head>
